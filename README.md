@@ -23,9 +23,6 @@ https://eipistar.dpdns.org/
 
 <img src="https://github.com/saeipi/KSChart/blob/master/Resources/memory.jpg" alt="memory占用率" width="800" height="458" align="middle"/>
 
-### 如果觉得好用就打个赏呗
-<img src="https://github.com/saeipi/KSChart/blob/master/Resources/Alipay.jpg" alt="Alipay" width="200" height="251" align="left"/>
-<img src="https://github.com/saeipi/KSChart/blob/master/Resources/WeChatPay.jpeg" alt="WeChatPay" width="200" height="275" align="middle"/>
 
 ## 开发环境
 - Xcode 11.0+
@@ -72,11 +69,6 @@ class KSKChartView: KSBaseView {
 2、精简代理方法
 3、对外API统一风格
 
-```
-
-## 下个版本
-```
-1、重新添加最大最小值的显示
 ```
 
 反馈/技术交流群:902071358
